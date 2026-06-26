@@ -1,0 +1,11 @@
+sample	sample_name	sample_source
+LR_SLiM_1	DNA_17C_ND_HE_UT	LC89_GFAP_rev_downstream
+LR_SLiM_2	DNA_G11-10_HE_UT	LC90_GFAP_rev_downstream
+LR_SLiM_3	DNA_G7-13_HE_Cas9	LC91_GFAP_rev_downstream
+LR_SLiM_4	DNA_G8-7_HE_Cas9	LC92_GFAP_rev_downstream
+LR_SLiM_5	DNA_G7-14_HE_Cas9	LC93_GFAP_rev_downstream
+LR_SLiM_6	DNA_17C_ND_HE_UT	LC89_GFAP_for_upstream
+LR_SLiM_7	DNA_G11-10_HE_UT	LC90_GFAP_for_upstream
+LR_SLiM_8	DNA_G7-13_HE_Cas9	LC91_GFAP_for_upstream
+LR_SLiM_9	DNA_G8-7_HE_Cas9	LC92_GFAP_for_upstream
+LR_SLiM_10	DNA_G7-14_HE_Cas9	LC93_GFAP_for_upstream
